@@ -1,186 +1,234 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&height=220&text=LOKESH%20PATIL&fontSize=55&fontColor=ffffff&stroke=6366f1&strokeWidth=1&animation=fadeIn&desc=ENGINEERING%20THE%20NEXT%20POSSIBILITY&descSize=15&descAlignY=70&color=0:09090b,50:17172e,100:312e81" width="100%" />
-
-<br/>
-
-### SOFTWARE ENGINEERING · SYSTEM DESIGN · CONTINUOUS INNOVATION
-
-<br/>
-
-*I don't just want to understand how technology works.*  
-*I want to understand how far it can go.*
-
-<br/>
-
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/lokesh-patil-548267331/)
-[![GitHub](https://img.shields.io/badge/GITHUB-Explore-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/lokeshLmp)
-[![Email](https://img.shields.io/badge/EMAIL-Contact-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:lokeshmanojp@gmail.com)
-
-</div>
-
----
-
-## ◈ THE MINDSET
-
-I'm an aspiring software engineer driven by curiosity, technical depth, and the ambition to build technology that makes a meaningful difference.
-
-My interests lie at the intersection of software engineering, intelligent systems, backend architecture, and emerging technologies.
-
-I enjoy exploring how individual components come together to form reliable, scalable systems — from the first architectural decision to the final user experience.
-
-I believe great engineering is not simply about writing code. It's about understanding problems deeply, making thoughtful decisions, and building solutions that stand the test of time.
-
----
-
-## ◈ AREAS OF INTEREST
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### ⚙️ Software Engineering
-
-- Object-Oriented Programming
-- Data Structures & Algorithms
-- Problem Solving
-- Clean Code & Design Principles
-- Software Architecture
-
-</td>
-<td width="50%" valign="top">
-
-### 🏗️ Backend & Systems
-
-- Java & Spring Boot
-- RESTful API Design
-- Database Architecture
-- Distributed Systems
-- Scalable Application Design
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🌐 Full-Stack Development
-
-- Modern Web Applications
-- React & JavaScript
-- Node.js & Express
-- Frontend Architecture
-- Application Integration
-
-</td>
-<td width="50%" valign="top">
-
-### 🧠 Emerging Technologies
-
-- Artificial Intelligence
-- Scientific Computing
-- Geospatial Technologies
-- Cloud Infrastructure
-- Intelligent Applications
-
-</td>
-</tr>
-</table>
-
----
-
-## ◈ TECHNOLOGY ECOSYSTEM
-
-### Languages
-
-<p>
-<img src="https://skillicons.dev/icons?i=java,python,c,js,html,css" />
-</p>
-
-### Frameworks & Development
-
-<p>
-<img src="https://skillicons.dev/icons?i=spring,react,nextjs,nodejs,express,fastapi,vite" />
-</p>
-
-### Databases & Infrastructure
-
-<p>
-<img src="https://skillicons.dev/icons?i=mongodb,mysql,aws,gcp,oracle,docker,git,github" />
-</p>
-
-### Platforms & Tools
-
-<p>
-<img src="https://skillicons.dev/icons?i=linux,postman,figma,vercel,netlify" />
-</p>
-
----
-
-## ◈ CURRENTLY EXPLORING
-
-- Strengthening Data Structures & Algorithms.
-- Deepening Java and Spring Boot expertise.
-- Understanding advanced backend architecture.
-- Building a stronger foundation in system design.
-- Exploring scalable APIs and distributed computing.
-- Improving software engineering fundamentals through continuous experimentation.
-
----
-
-## ◈ GITHUB ACTIVITY
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=lokeshLmp&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
-
-<img width="49%" src="https://streak-stats.demolab.com?user=lokeshLmp&theme=tokyonight&hide_border=true" />
+<a href="https://github.com/lokeshLmp">
+  <img
+    src="https://raw.githubusercontent.com/lokeshLmp/lokeshLmp/main/assets/lokesh-developer-showcase.gif.gif"
+    width="100%"
+    alt="Lokesh's Animated Developer Workspace"
+  />
+</a>
 
 <br/><br/>
 
-<img width="65%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lokeshLmp&layout=compact&theme=tokyonight&hide_border=true" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=2800&pause=900&color=7AA2F7&center=true&vCenter=true&width=850&lines=SOFTWARE+ENGINEERING;BUILDING+INTELLIGENT+SYSTEMS;EXPLORING+ARTIFICIAL+INTELLIGENCE;ENGINEERING+THE+NEXT+POSSIBILITY" alt="Animated engineering introduction" />
+
+<br/><br/>
+
+<a href="mailto:lokeshmanojp@gmail.com"><img src="https://img.shields.io/badge/EMAIL-151B2B?style=for-the-badge&logo=gmail&logoColor=EA4335" height="32"/></a>
+<a href="https://www.linkedin.com/in/lokesh-patil-548267331/"><img src="https://img.shields.io/badge/LINKEDIN-151B2B?style=for-the-badge&logo=linkedin&logoColor=0A66C2" height="32"/></a>
+<a href="https://x.com/Lokesh_LMP"><img src="https://img.shields.io/badge/X-151B2B?style=for-the-badge&logo=x&logoColor=FFFFFF" height="32"/></a>
+<a href="https://www.instagram.com/lokesh_lmp/"><img src="https://img.shields.io/badge/INSTAGRAM-151B2B?style=for-the-badge&logo=instagram&logoColor=E4405F" height="32"/></a>
+
+<br/><br/>
+
+**SOFTWARE ENGINEERING · INTELLIGENT SYSTEMS · SCIENTIFIC COMPUTING**
+
+*Curiosity is the starting point. Engineering is how ideas become reality.*
+
+</div>
+
+---
+---
+
+<h2 align="center">01 — THE ENGINEER</h2>
+
+I'm an aspiring software engineer fascinated by the intersection of technology, science, and intelligent systems.
+
+I enjoy exploring how software works beneath the surface — from algorithms and backend architecture to data-driven applications and complex engineering systems.
+
+My approach is built around three principles:
+
+- **Understand deeply** — learn the fundamentals behind the technology.
+- **Engineer thoughtfully** — build with structure, purpose, and precision.
+- **Explore continuously** — stay curious about what hasn't been built yet.
+
+I don't see programming as simply writing code. I see it as a way to understand problems, design solutions, and turn ambitious ideas into working systems.
+
+---
+
+<h2 align="center">02 — AREAS OF EXPLORATION</h2>
+
+<div align="center">
+
+| SOFTWARE ENGINEERING | INTELLIGENT SYSTEMS |
+|:---:|:---:|
+| Object-oriented programming | Artificial intelligence |
+| Data structures & algorithms | AI-assisted applications |
+| Backend architecture | Scientific computing |
+| Problem solving | Intelligent interfaces |
+
+| SYSTEMS & BACKEND | FULL-STACK DEVELOPMENT |
+|:---:|:---:|
+| REST API development | React applications |
+| Database design | TypeScript |
+| Java & Spring Boot | Node.js |
+| Application architecture | Modern web technologies |
 
 </div>
 
 ---
 
-## ◈ BEYOND THE CODE
-
-I believe the most interesting problems exist beyond the boundaries of a single technology.
-
-I'm particularly fascinated by:
-
-- Space exploration and planetary science.
-- The engineering behind intelligent machines.
-- The intersection of software and physical systems.
-- Large-scale technology and infrastructure.
-- The future of human-computer interaction.
-
-I enjoy learning across disciplines because some of the most interesting engineering ideas emerge when different fields meet.
-
----
-
-## ◈ CONNECT
-
-I'm open to meaningful conversations, technical discussions, collaborations, and opportunities to learn from people building interesting things.
-
-Whether it's software architecture, backend engineering, emerging technologies, or an ambitious new idea — I'm always interested in exploring what's possible.
+<h2 align="center">03 — TECHNOLOGY ECOSYSTEM</h2>
 
 <div align="center">
 
-### THINK DEEPLY. BUILD INTELLIGENTLY. GO BEYOND.
+### PROGRAMMING LANGUAGES
+
+<img src="https://skillicons.dev/icons?i=java,python,c,js,ts,html,css&theme=dark" alt="Programming languages" />
+
+<br/><br/>
+
+### FRAMEWORKS & DEVELOPMENT
+
+<img src="https://skillicons.dev/icons?i=spring,react,nodejs,express,fastapi,vite&theme=dark" alt="Frameworks and development tools" />
+
+<br/><br/>
+
+### DATABASES & INFRASTRUCTURE
+
+<img src="https://skillicons.dev/icons?i=mongodb,mysql,aws,gcp,git,github&theme=dark" alt="Databases and infrastructure" />
+
+<br/><br/>
+
+### PLATFORMS
+
+<img src="https://skillicons.dev/icons?i=vercel,netlify&theme=dark" alt="Deployment platforms" />
+
+</div>
+
+---
+
+<h2 align="center">04 — ENGINEERING PROJECTS</h2>
+
+<div align="center">
+
+### 🔴 MARSIGHT
+**An Integrated Mars Exploration Planning System**
+
+An exploration-focused platform combining planetary data, terrain intelligence, scientific context, and mission-planning capabilities.
+
+`GEOSPATIAL ENGINEERING` `SCIENTIFIC COMPUTING` `TERRAIN INTELLIGENCE`
+
+<a href="https://github.com/lokeshLmp/MARSIGHT-Platform">
+<img src="https://img.shields.io/badge/EXPLORE_MARSIGHT-243B68?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+<br/><br/>
+
+### 🌍 TRAVELORA
+
+A travel-focused application exploring modern web development and user-oriented digital experiences.
+
+`APPLICATION DEVELOPMENT` `WEB TECHNOLOGIES`
+
+<a href="https://github.com/lokeshLmp/travelora_lmp">
+<img src="https://img.shields.io/badge/EXPLORE_TRAVELORA-243B68?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+<br/><br/>
+
+### 🌱 ECOPLATE
+
+A project exploring practical software solutions through application development.
+
+`SOFTWARE DEVELOPMENT` `PROBLEM SOLVING`
+
+<a href="https://github.com/lokeshLmp/EcoPlate">
+<img src="https://img.shields.io/badge/EXPLORE_ECOPLATE-243B68?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+</div>
+
+---
+
+<h2 align="center">05 — EXPLORE MY UNIVERSE</h2>
+
+<div align="center">
+
+*Every repository represents another experiment, another problem, and another opportunity to learn.*
 
 <br/>
 
-*The goal isn't to write more code.*  
-*It's to create something worth building.*
+<a href="https://github.com/lokeshLmp?tab=repositories">
+<img src="https://img.shields.io/badge/◈_EXPLORE_ALL_REPOSITORIES-344F91?style=for-the-badge&logo=github&logoColor=white" height="48"/>
+</a>
+
+<br/><br/>
+
+<a href="https://github.com/lokeshLmp?tab=projects">
+<img src="https://img.shields.io/badge/EXPLORE_PROJECTS-151B2B?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</div>
+
+---
+
+<h2 align="center">06 — CURRENTLY EXPLORING</h2>
+
+<div align="center">
+
+| FIELD | DIRECTION |
+|:---|:---|
+| Backend Engineering | Java, Spring Boot, APIs and architecture |
+| Artificial Intelligence | Intelligent applications and AI integration |
+| System Design | Scalable software and architectural thinking |
+| Scientific Computing | Data-driven and computational applications |
+| Computer Science | Algorithms, fundamentals and problem solving |
+
+</div>
+
+---
+
+<h2 align="center">07 — GITHUB ANALYTICS</h2>
+
+<div align="center">
+
+<img width="49%" height="180" src="https://github-readme-stats.vercel.app/api?username=lokeshLmp&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub statistics"/><img width="49%" height="180" src="https://streak-stats.demolab.com?user=lokeshLmp&theme=tokyonight&hide_border=true" alt="GitHub contribution streak"/>
+
+<br/><br/>
+
+<img width="55%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lokeshLmp&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Most used programming languages"/>
+
+</div>
+
+---
+
+<h2 align="center">08 — BEYOND THE TERMINAL</h2>
+
+<div align="center">
+
+**SPACE EXPLORATION · FUTURISTIC TECHNOLOGY · INTELLIGENT MACHINES · SCIENTIFIC DISCOVERY**
+
+I'm particularly fascinated by the engineering challenges that emerge when software meets the physical world.
+
+From planetary exploration to intelligent machines, I enjoy discovering the possibilities that exist between disciplines.
 
 <br/>
 
-[![LinkedIn](https://img.shields.io/badge/LET'S_CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/lokesh-patil-548267331/)
-[![Email](https://img.shields.io/badge/GET_IN_TOUCH-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:lokeshmanojp@gmail.com)
+*The most interesting problems are often the ones we haven't figured out how to solve yet.*
+
+</div>
+
+---
+
+<div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=3500&pause=1000&color=7AA2F7&center=true&vCenter=true&width=700&lines=THINK+DEEPLY.;BUILD+INTELLIGENTLY.;EXPLORE+WITHOUT+LIMITS." alt="Closing animation"/>
+
+<br/><br/>
+
+**LOKESH PATIL**
+
+*ENGINEERING THE NEXT POSSIBILITY.*
 
 <br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:312e81,50:17172e,100:09090b&height=110&section=footer" width="100%" />
+<a href="https://github.com/lokeshLmp">
+<img src="https://img.shields.io/badge/GITHUB-151B2B?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<br/><br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:526DCE,50:101B35,100:050816" />
 
 </div>
