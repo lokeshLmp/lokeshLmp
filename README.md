@@ -46,27 +46,57 @@ I don't see programming as simply writing code. I see it as a way to understand 
 
 ---
 
-<h2 align="center">02 — AREAS OF EXPLORATION</h2>
+<h2 align="center">02 — ENGINEERING DOMAINS</h2>
 
 <div align="center">
-
-| SOFTWARE ENGINEERING | INTELLIGENT SYSTEMS |
-|:---:|:---:|
-| Object-oriented programming | Artificial intelligence |
-| Data structures & algorithms | AI-assisted applications |
-| Backend architecture | Scientific computing |
-| Problem solving | Intelligent interfaces |
-
-| SYSTEMS & BACKEND | FULL-STACK DEVELOPMENT |
-|:---:|:---:|
-| REST API development | React applications |
-| Database design | TypeScript |
-| Java & Spring Boot | Node.js |
-| Application architecture | Modern web technologies |
-
+<table>
+  <tr>
+    <td width="320" align="center" valign="middle">
+      <h3 align="center">01 / SOFTWARE ENGINEERING</h3>
+      <p align="center">
+        Object-Oriented Design<br/>
+        Data Structures &amp; Algorithms<br/>
+        Problem Solving<br/>
+        Software Architecture
+      </p>
+    </td>
+    <td width="320" align="center" valign="middle">
+      <h3 align="center">02 / INTELLIGENT SYSTEMS</h3>
+      <p align="center">
+        Artificial Intelligence<br/>
+        AI-Integrated Applications<br/>
+        Intelligent Interfaces<br/>
+        Computational Thinking
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="320" align="center" valign="middle">
+      <h3 align="center">03 / BACKEND ENGINEERING</h3>
+      <p align="center">
+        Java &amp; Spring Boot<br/>
+        REST API Development<br/>
+        Database Design<br/>
+        Application Architecture
+      </p>
+    </td>
+    <td width="320" align="center" valign="middle">
+      <h3 align="center">04 / SCIENTIFIC COMPUTING</h3>
+      <p align="center">
+        Planetary Data Exploration<br/>
+        Geospatial Computing<br/>
+        Terrain Visualization<br/>
+        Data-Driven Applications
+      </p>
+    </td>
+  </tr>
+</table>
 </div>
 
+<br/>
+
 ---
+
 
 <h2 align="center">03 — TECHNOLOGY ECOSYSTEM</h2>
 
@@ -97,6 +127,7 @@ I don't see programming as simply writing code. I see it as a way to understand 
 </div>
 
 ---
+
 
 <h2 align="center">04 — ENGINEERING PROJECTS</h2>
 
@@ -153,7 +184,7 @@ A project exploring practical software solutions through application development
 <img src="https://img.shields.io/badge/◈_EXPLORE_ALL_REPOSITORIES-344F91?style=for-the-badge&logo=github&logoColor=white" height="48"/>
 </a>
 
-<br/><br/>
+<br/>
 
 <a href="https://github.com/lokeshLmp?tab=projects">
 <img src="https://img.shields.io/badge/EXPLORE_PROJECTS-151B2B?style=for-the-badge&logo=github&logoColor=white"/>
@@ -167,31 +198,83 @@ A project exploring practical software solutions through application development
 
 <div align="center">
 
-| FIELD | DIRECTION |
-|:---|:---|
-| Backend Engineering | Java, Spring Boot, APIs and architecture |
-| Artificial Intelligence | Intelligent applications and AI integration |
-| System Design | Scalable software and architectural thinking |
-| Scientific Computing | Data-driven and computational applications |
-| Computer Science | Algorithms, fundamentals and problem solving |
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### ⚙️ BACKEND ENGINEERING
+
+Java · Spring Boot · REST APIs
+
+</td>
+<td width="50%" valign="top">
+
+### 🧠 ARTIFICIAL INTELLIGENCE
+
+Intelligent Applications · AI Integration
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🏗️ SYSTEM DESIGN
+
+Scalable Software · Application Architecture
+
+</td>
+<td width="50%" valign="top">
+
+### 🪐 SCIENTIFIC COMPUTING
+
+Data-driven Systems · Computational Applications
+
+</td>
+</tr>
+<tr>
+<td colspan="2" align="center">
+
+### ◈ COMPUTER SCIENCE
+
+Data Structures · Algorithms · Problem Solving
+
+</td>
+</tr>
+</table>
 
 </div>
 
 ---
 
 <h2 align="center">07 — GITHUB ANALYTICS</h2>
-
 <div align="center">
 
-<img width="49%" height="180" src="https://github-readme-stats.vercel.app/api?username=lokeshLmp&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub statistics"/><img width="49%" height="180" src="https://streak-stats.demolab.com?user=lokeshLmp&theme=tokyonight&hide_border=true" alt="GitHub contribution streak"/>
+<img
+  src="https://github-readme-stats.vercel.app/api?username=lokeshLmp&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github"
+  width="49%"
+  height="195"
+  alt="GitHub Statistics"
+/>
+<img
+  src="https://streak-stats.demolab.com?user=lokeshLmp&theme=tokyonight&hide_border=true"
+  width="49%"
+  height="195"
+  alt="GitHub Contribution Streak"
+/>
 
-<br/><br/>
+<br/>
 
-<img width="55%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lokeshLmp&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Most used programming languages"/>
-
-</div>
+<img
+  src="https://github-readme-stats.vercel.app/api/top-langs/?username=lokeshLmp&layout=compact&theme=tokyonight&hide_border=true&langs_count=8"
+  width="50%"
+  height="300"
+  alt="Most Used Languages"
+/>
 
 ---
+
+
+</div>
 
 <h2 align="center">08 — BEYOND THE TERMINAL</h2>
 
@@ -215,7 +298,7 @@ From planetary exploration to intelligent machines, I enjoy discovering the poss
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=3500&pause=1000&color=7AA2F7&center=true&vCenter=true&width=700&lines=THINK+DEEPLY.;BUILD+INTELLIGENTLY.;EXPLORE+WITHOUT+LIMITS." alt="Closing animation"/>
 
-<br/><br/>
+<br/>
 
 **LOKESH PATIL**
 
@@ -227,8 +310,3 @@ From planetary exploration to intelligent machines, I enjoy discovering the poss
 <img src="https://img.shields.io/badge/GITHUB-151B2B?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
-<br/><br/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:526DCE,50:101B35,100:050816" />
-
-</div>
