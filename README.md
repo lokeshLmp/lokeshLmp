@@ -44,7 +44,11 @@ My approach is built around three principles:
 
 I don't see programming as simply writing code. I see it as a way to understand problems, design solutions, and turn ambitious ideas into working systems.
 
+
+</div>
+
 ---
+
 
 <h2 align="center">02 — ENGINEERING DOMAINS</h2>
 
@@ -91,18 +95,17 @@ I don't see programming as simply writing code. I see it as a way to understand 
     </td>
   </tr>
 </table>
+<br/>  
+
 </div>
 
-<br/>
-
 ---
-
 
 <h2 align="center">03 — TECHNOLOGY ECOSYSTEM</h2>
 
 <div align="center">
 
-### PROGRAMMING LANGUAGES
+<h3 align="center">PROGRAMMING LANGUAGES</h3>
 
 <img src="https://skillicons.dev/icons?i=java,python,c,js,ts,html,css&theme=dark" alt="Programming languages" />
 
@@ -202,9 +205,11 @@ A project exploring practical software solutions through application development
 <tr>
 <td width="50%" valign="top">
 
-### ⚙️ BACKEND ENGINEERING
+<h3 align="center">⚙️ BACKEND ENGINEERING</h3>
 
+<p align="center">
 Java · Spring Boot · REST APIs
+</p>
 
 </td>
 <td width="50%" valign="top">
@@ -246,6 +251,9 @@ Data Structures · Algorithms · Problem Solving
 
 ---
 
+
+</div>
+
 <h2 align="center">07 — GITHUB ANALYTICS</h2>
 <div align="center">
 
@@ -271,10 +279,10 @@ Data Structures · Algorithms · Problem Solving
   alt="Most Used Languages"
 />
 
+</div>
+
 ---
 
-
-</div>
 
 <h2 align="center">08 — BEYOND THE TERMINAL</h2>
 
@@ -310,3 +318,4 @@ From planetary exploration to intelligent machines, I enjoy discovering the poss
 <img src="https://img.shields.io/badge/GITHUB-151B2B?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
+</div>
