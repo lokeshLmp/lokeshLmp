@@ -3,7 +3,7 @@
 <a href="https://github.com/lokeshLmp">
   <img
     src="https://raw.githubusercontent.com/lokeshLmp/lokeshLmp/main/assets/lokesh-developer-showcase.gif.gif"
-    width="100%"
+    width="75%"
     alt="Lokesh's Animated Developer Workspace"
   />
 </a>
