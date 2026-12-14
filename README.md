@@ -7,17 +7,14 @@
     alt="Lokesh Patil — Developer Workspace"
   />
 </a>
-
-<br/><br/>
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=2800&pause=900&color=7AA2F7&center=true&vCenter=true&width=850&lines=SOFTWARE+ENGINEERING;BUILDING+INTELLIGENT+SYSTEMS;EXPLORING+ARTIFICIAL+INTELLIGENCE;ENGINEERING+THE+NEXT+POSSIBILITY" alt="Engineering introduction" />
 <br/>
-
 <a href="mailto:lokeshmanojp@gmail.com"><img src="https://img.shields.io/badge/EMAIL-151B2B?style=for-the-badge&logo=gmail&logoColor=EA4335" height="32"/></a>
 <a href="https://www.linkedin.com/in/lokesh-patil-548267331/"><img src="https://img.shields.io/badge/LINKEDIN-151B2B?style=for-the-badge&logo=linkedin&logoColor=0A66C2" height="32"/></a>
 <a href="https://x.com/Lokesh_LMP"><img src="https://img.shields.io/badge/X-151B2B?style=for-the-badge&logo=x&logoColor=FFFFFF" height="32"/></a>
 <a href="https://www.instagram.com/lokesh_lmp/"><img src="https://img.shields.io/badge/INSTAGRAM-151B2B?style=for-the-badge&logo=instagram&logoColor=E4405F" height="32"/></a>
-<br/>
+<br/><br/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=2800&pause=900&color=7AA2F7&center=true&vCenter=true&width=850&lines=SOFTWARE+ENGINEERING;BUILDING+INTELLIGENT+SYSTEMS;EXPLORING+ARTIFICIAL+INTELLIGENCE;ENGINEERING+THE+NEXT+POSSIBILITY" alt="Engineering introduction" />
+<br/><br/>
 
 **SOFTWARE ENGINEERING · INTELLIGENT SYSTEMS · SCIENTIFIC COMPUTING**
 
