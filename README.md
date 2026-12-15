@@ -4,6 +4,7 @@
   <img
     src="https://raw.githubusercontent.com/lokeshLmp/lokeshLmp/main/assets/lokesh-developer-showcase.gif.gif"
     width="65%"
+       height="300"
     alt="Lokesh Patil — Developer Workspace"
   />
 </a>
