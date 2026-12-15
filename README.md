@@ -267,7 +267,7 @@ Data Structures · Algorithms · Problem Solving
   <img
     src="https://streak-stats.demolab.com?user=lokeshLmp&theme=tokyonight&hide_border=true&background=1A1B27&border=1A1B27"
     width="50%"
-    height="200"
+    height="197"
     alt="GitHub Contribution Streak"
   />
 </p>
