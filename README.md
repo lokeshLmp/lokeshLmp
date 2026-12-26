@@ -144,8 +144,8 @@ An exploration-focused platform combining planetary data, terrain intelligence, 
 
 `GEOSPATIAL ENGINEERING` `SCIENTIFIC COMPUTING` `TERRAIN INTELLIGENCE`
 
-<a href="https://github.com/lokeshLmp/MARSIGHT-Platform">
-<img src="https://img.shields.io/badge/EXPLORE_MARSIGHT-243B68?style=for-the-badge&logo=github&logoColor=white" />
+<a href="https://marsight-platform-web.onrender.com">
+<img src="assets/project-badges/marsight.svg" height="36" alt="Explore MARSIGHT" />
 </a>
 
 <br/><br/>
@@ -156,8 +156,8 @@ A travel-focused application exploring modern web development and user-oriented 
 
 `APPLICATION DEVELOPMENT` `WEB TECHNOLOGIES`
 
-<a href="https://github.com/lokeshLmp/travelora_lmp">
-<img src="https://img.shields.io/badge/EXPLORE_TRAVELORA-243B68?style=for-the-badge&logo=github&logoColor=white" />
+<a href="https://travelora-2-0.onrender.com/">
+<img src="assets/project-badges/travelora.svg" height="36" alt="Explore TRAVELORA" />
 </a>
 
 <br/><br/>
@@ -168,8 +168,8 @@ A project exploring practical software solutions through application development
 
 `SOFTWARE DEVELOPMENT` `PROBLEM SOLVING`
 
-<a href="https://github.com/lokeshLmp/EcoPlate">
-<img src="https://img.shields.io/badge/EXPLORE_ECOPLATE-243B68?style=for-the-badge&logo=github&logoColor=white" />
+<a href="https://lokeshlmp.github.io/EcoPlate/">
+<img src="assets/project-badges/ecoplate.svg" height="36" alt="Explore ECOPLATE" />
 </a>
 
 </div>
