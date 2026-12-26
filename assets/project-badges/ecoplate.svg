@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="96" viewBox="0 0 600 96">
+<rect width="600" height="96" fill="#243B68"/>
+<g transform="translate(18 17)">
+<path d="M8 62 C8 31 28 9 61 9 C61 42 39 64 8 62Z" fill="#FFFFFF"/>
+<path d="M8 62 C25 46 39 31 56 15" fill="none" stroke="#243B68" stroke-width="3" stroke-linecap="round"/>
+</g>
+<text x="320" y="61" text-anchor="middle" fill="#FFFFFF" font-family="JetBrains Mono, Courier New, monospace" font-size="26" font-weight="700" letter-spacing="0.5">EXPLORE ECOPLATE</text>
+<path d="M558 57 L578 37 M563 37 H578 V52" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="square" stroke-linejoin="miter"/>
+</svg>
