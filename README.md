@@ -257,34 +257,37 @@ Data Structures · Algorithms · Problem Solving
 
 <h2 align="center">07 — GITHUB ANALYTICS</h2>
 
-<p align="center">
-  <img
-    src="https://github-readme-stats.vercel.app/api?username=lokeshLmp&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github"
-    width="49%"
-    height="195"
-    alt="GitHub Statistics"
-  />
-  <img
-    src="https://streak-stats.demolab.com?user=lokeshLmp&theme=tokyonight&hide_border=true&background=1A1B27&border=1A1B27"
-    width="50%"
-    height="197"
-    alt="GitHub Contribution Streak"
-  />
-</p>
-
-<p align="center">
-  <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=lokeshLmp&layout=compact&theme=tokyonight&hide_border=true&langs_count=8"
-    width="50%"
-    height="300"
-    alt="Most Used Languages"
-  />
-</p>
-
+<div align="center">
+  <table>
+    <tr>
+      <td width="50%" align="center" valign="middle">
+        <img
+          src="https://github-readme-stats.vercel.app/api?username=lokeshLmp&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github"
+          width="100%"
+          alt="GitHub Statistics"
+        />
+      </td>
+      <td width="50%" align="center" valign="middle">
+        <img
+          src="https://streak-stats.demolab.com?user=lokeshLmp&theme=tokyonight&hide_border=true&background=1A1B27&border=1A1B27"
+          width="100%"
+          alt="GitHub Contribution Streak"
+        />
+      </td>
+    </tr>
+    <tr>
+      <td colspan="2" align="center">
+        <img
+          src="https://github-readme-stats.vercel.app/api/top-langs/?username=lokeshLmp&layout=compact&theme=tokyonight&hide_border=true&langs_count=8"
+          width="60%"
+          alt="Most Used Languages"
+        />
+      </td>
+    </tr>
+  </table>
 </div>
 
 ---
-
 
 <h2 align="center">08 — BEYOND THE TERMINAL</h2>
 
