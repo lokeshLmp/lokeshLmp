@@ -168,7 +168,7 @@ A project exploring practical software solutions through application development
 
 `SOFTWARE DEVELOPMENT` `PROBLEM SOLVING`
 
-<a href="https://lokeshlmp.github.io/EcoPlate/">
+<a href="https://ecoplate-eyao.onrender.com/">
 <img src="assets/project-badges/ecoplate.svg" height="36" alt="Explore ECOPLATE" />
 </a>
 
