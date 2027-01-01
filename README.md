@@ -284,6 +284,8 @@ Data Structures · Algorithms · Problem Solving
 
 
 
+---
+
 <h2 align="center">08 — BEYOND THE TERMINAL</h2>
 
 <div align="center">
