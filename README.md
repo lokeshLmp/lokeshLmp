@@ -259,7 +259,7 @@ Data Structures · Algorithms · Problem Solving
 
 <p align="center">
   <img
-    src="https://github-readme-stats.vercel.app/api?username=lokeshLmp&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github"
+    src="https://github-stats-extended.vercel.app/api?username=lokeshLmp&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github"
     width="49%"
     height="195"
     alt="GitHub Statistics"
@@ -267,24 +267,24 @@ Data Structures · Algorithms · Problem Solving
   <img
     src="https://streak-stats.demolab.com?user=lokeshLmp&theme=tokyonight&hide_border=true&background=1A1B27&border=1A1B27"
     width="50%"
-    height="197"
+    height="195"
     alt="GitHub Contribution Streak"
   />
 </p>
 
 <p align="center">
   <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=lokeshLmp&layout=compact&theme=tokyonight&hide_border=true&langs_count=8"
+    src="https://github-stats-extended.vercel.app/api/top-langs/?username=lokeshLmp&layout=compact&theme=tokyonight&hide_border=true&langs_count=8"
     width="50%"
-    height="300"
+    height="200"
     alt="Most Used Languages"
   />
 </p>
-
 </div>
 
----
 
+
+---
 
 <h2 align="center">08 — BEYOND THE TERMINAL</h2>
 
