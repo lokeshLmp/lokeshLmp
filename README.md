@@ -275,7 +275,7 @@ Data Structures · Algorithms · Problem Solving
 <p align="center">
   <img
     src="https://github-stats-extended.vercel.app/api/top-langs/?username=lokeshLmp&layout=compact&theme=tokyonight&hide_border=true&langs_count=8"
-    width="50%"
+    width="80%"
     height="200"
     alt="Most Used Languages"
   />
